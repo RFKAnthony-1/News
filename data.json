@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T18:38:34.812Z",
+  "updatedAt": "2026-11-28T17:18:07.572Z",
   "categories": [
     {
       "id": "closures",
@@ -22,86 +22,5 @@
       "live": false
     }
   ],
-  "stories": [
-    {
-      "inst": "guardian",
-      "instLabel": "Guardian Credit Union (AL)",
-      "color": "c-teal",
-      "category": "closures",
-      "headline": "App State & James Madison Advance to Semifinal Saturday at Guardian Credit Union Sun Belt Baseball Championship",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSlZUS0tkYjhjdmFUSXlJUERMSmhnWm5ueE1TeWFCcWZuOVo5SkdNSnNmRmhrLVZWbTgwd1lPRVlqRVdzRDd1ejkxdFdIRzJ1Nlhudkt0dnpqSE9jdmktb0dRNU9VTkhsOTFWR1l6Y1R6RXJmZ1NISGZtT2hiUW51UEl1WUxzNUktREE0REU4NVZ2TDBvN3F5LXp4eHhhaXNVZ1hvWktuSVBsZkd3cmxNYnVreVNua3dlODFReXFhRUZQcEgzT1l2RkZzMERjU0R0NE04Y0wzLV9Ra3hnckJKQU9WRDB2cUZUdUlF?oc=5",
-      "date": "May 24, 2024",
-      "source": "Sun Belt Conference"
-    },
-    {
-      "inst": "guardian",
-      "instLabel": "Guardian Credit Union (AL)",
-      "color": "c-teal",
-      "category": "closures",
-      "headline": "Coastal Carolina & Old Dominion Advance to Double-Elimination Portion of Guardian Credit Union Sun Belt Baseball Championship",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQSm91TTEtSGJPWWJBX0x1Q3dpRkFqc3dBM0FfMW8wSktQRTRKN0pYcGc0Z1BXN3EyRTlXNkJhNUswUUFZeVI5ODQ2S2J0bWp6bkZKRHpyN1B0UzNHZjVmbzM3eW9NVnlOak94Wkl4VUJZTks4d0tXSjBfaXFJRWduZjJqU3UzYUZYMVRkOE9hSnRDLU5kUVhXdFBSTW1yaHBET3ItRkd0SjJOQXA0LWYyRnBjMFBRUXhDWlk3eGtwT2tkZUZtU1dkMjgyMmh1bDhNTXg0TUVMUjBmbVc3RVdRWjB0TXZMaXRWNW90RUFRdkZDRnpleGdoZE1Mc2RRdw?oc=5",
-      "date": "May 21, 2024",
-      "source": "Sun Belt Conference"
-    },
-    {
-      "inst": "guardian",
-      "instLabel": "Guardian Credit Union (AL)",
-      "color": "c-teal",
-      "category": "closures",
-      "headline": "Bracket Set for 2024 Guardian Credit Union Sun Belt Conference Baseball Championship Presented by Troy University",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPLURrNmlVa0ZNVDRxdTQ2dUEwbEdWSl9nQjIybEk3TDhMeUJCUjJuXzVqRGJ1WUJncW5xeHJ2cVgxSWxjSjJfdmVTaVY4VDJ6aGdtSFhXdHlZN0QyUkhPWklFT0NfcHpKaXZVZ25kSVluM0lTSGk0RF9CWU05cEt0MXBUd1kxSjZkQzZXbHplRlRZZFJFbzhCSkMtZUw2X0VJbUF6X1pqWU1KVHhNcnJrLUYwcE5SVC11cTVOR05JenBSenI0Z3k0QmdYYzBpblFoekJiNWV5cVBYdTM5TnZxZDJkaE85VDRRUXluY0tvM0s?oc=5",
-      "date": "May 18, 2024",
-      "source": "Sun Belt Conference"
-    },
-    {
-      "inst": "marcus",
-      "instLabel": "Marcus by Goldman Sachs",
-      "color": "c-coral",
-      "category": "closures",
-      "headline": "Goldman Sachs closes Marcus account to new UK savers",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdGVsZVZVMkMtMEVYQzFvVHZNdzFoWnNvN0RLekxFUVZFWUYyaTNRWUFKeG1qeVVudWYyM3FhX3VTSzVVQ25weTdQVFU5ZVpqR1lRSDFfMzZteEpyN1NFcFVtVXBndDAtRkpPN2M4YlVZdVpDS20yb0hSY0VvWV9IOTlkalYwYndKSG5Ha3FOWkNaRkF5Qlp1Qlp5NllXb1g2S0xYczd6ZkhJWkVHMFRn?oc=5",
-      "date": "Jun 10, 2020",
-      "source": "The Guardian"
-    },
-    {
-      "inst": "marcus",
-      "instLabel": "Marcus by Goldman Sachs",
-      "color": "c-coral",
-      "category": "closures",
-      "headline": "Savings surge forces Goldman to shut Marcus to new UK clients",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTjRKYWY0eFA5TkxUdFRlVk0wMEQyTVFvV0pyeDEwdXowRzloQjByeVpwemFRVkZLaFVBYXB5S1JUQk1leTZ6eFNzRmdadVh5NjNHU1UyNk9iYmVWQWxJanhkcWVMWkZZU0JNQ2VRMGsxd0Iyc0R6SnlPMzFVNnp2SEhZTWluYjlsRTB1T000S0JrMklKd0lQZ2xIWFJTNTjSAaQBQVVfeXFMUFgwRklZaXVmV1k0dmFVNnlWZFlDdmdGM21fNUtiREZlaHlBZ0FsU3VQZnF5bExaLTVfTG94TUVZOEV4eEdNZjcyY1B2NGRhdXlfTVhoTWVEN0tUZ3BZZUc4YVQzZ0pPcTlDamcxWVlfY0RmOGt0bWhNRG9jUGMwc2UxRjhidXZEZ05kdW1EVC1Ib0RFODVlOG9rWlBWVjVGeDQ0WXE?oc=5",
-      "date": "Jun 10, 2020",
-      "source": "CNBC"
-    },
-    {
-      "inst": "industry",
-      "instLabel": "Industry-wide",
-      "color": "c-gray",
-      "category": "closures",
-      "headline": "Are banks open on Thanksgiving 2026? Branch hours, ATMs, and Black Friday reopening",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONUFxV3Nsb3lnaTVKQzlBYzZ4MjUtdkFJYXJSbjhxTFJEM1hCaU85U1ByWTJuUWFiZzFQUEUyb0FPQlFvOXo1M2dGNFJiMUNldjA0VlJsZ1BoRkpUNEFabUllQ19sNThjZDRPVEQzU1pyVW9sT1Y3V0hHQ1o0ejFrVk05MHVGU09wc1BHYnVSQjJ5MUhKbFJMbTBCdG1IWi1YR1lfZFBydWQ1VDFwRGtUVWI5dW5wTnlROG4wU2tuajVTVjJMRUg2btIBzgFBVV95cUxPQUYxWm9CNWhIblZVbUJDbUNYVnY3V3dlSm43LV9FazRqZEQ5MERmN2pZLVktUnRZMXE5WU43ajF5dG54bzFaaGNhTk5vMzJUS3J4LW02QkRTaThvd3BPQVhxVTNlWjk5YnRFOFppUWxzX2ltcDNWRE51LXlGM1QtekJDUGUxcEJSTnM5V1ZJQjhCXzhYMzQ4bUtaaVQyTzNnaDVtNkdLMGNsVE1WeFBVcmhBUU9ZZ2EtWnpTbWpZbjNvOElLNWpDdkJPRU5HQQ?oc=5",
-      "date": "Nov 25, 2026",
-      "source": "Clarin.com"
-    },
-    {
-      "inst": "industry",
-      "instLabel": "Industry-wide",
-      "color": "c-gray",
-      "category": "closures",
-      "headline": "Confirmed | Bank branches will be closed for 24 hours: no in-person service or teller transactions at Wells Fargo",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdTZwbnBnQUlCOE9UV2wxcG1IQlkyZVZOcngyRndMTDM2RnFHVHdTZS1kbi1nMkNnRUdjVGszM2FiMnV3a0xkUUlfU292ZGRGY3F5RkpDeWY5MF9TaGVqY3RUVEZESW13dEZnRlZMbUdNZEZSMVJpSFZFYjR0aTZKVDhLRkVuVGlCc2F0cllXSTNzelppdTlJaklpcEQtQ3J0UDdYZFZDODEzWnJrWk03d0p6M0NzYk1RM3VaaE1xRm9PTDBIaVkzMnUycjdWT2pGUW5wbm1KSnNGR25qalE?oc=5",
-      "date": "Nov 25, 2026",
-      "source": "El Cronista"
-    },
-    {
-      "inst": "industry",
-      "instLabel": "Industry-wide",
-      "color": "c-gray",
-      "category": "closures",
-      "headline": "California Leads Bank Branch Closures as Costs Climb",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcmU2ZkVRV1RpMnZMM2IyNEhFcDFCNVJjZXk2SUJlUDdZS01aVXh2MzdwdzZLN2luRWIxMS14NGRJVnZObXNQUUlOaE9mYkhtYVhSZW9TRkFEUXZ3aFFMVU9ONjZSN1NNVjRpNnhCb0RET3Q1dUVDTFA0aV9HcUg4XzhQSVFVNVp0bmN2ckU2WVAzbXE1c3hQOF9iOURKX3Jh?oc=5",
-      "date": "Nov 24, 2026",
-      "source": "Yahoo Finance"
-    }
-  ]
+  "stories": []
 }
