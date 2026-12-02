@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T21:53:42.456Z",
+  "updatedAt": "2026-12-02T06:27:16.851Z",
   "categories": [
     {
       "id": "closures",
@@ -64,34 +64,24 @@
       "source": "The Guardian"
     },
     {
-      "inst": "marcus",
-      "instLabel": "Marcus by Goldman Sachs",
-      "color": "c-coral",
+      "inst": "industry",
+      "instLabel": "Industry-wide",
+      "color": "c-gray",
       "category": "closures",
-      "headline": "Savings surge forces Goldman to shut Marcus to new UK clients",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTjRKYWY0eFA5TkxUdFRlVk0wMEQyTVFvV0pyeDEwdXowRzloQjByeVpwemFRVkZLaFVBYXB5S1JUQk1leTZ6eFNzRmdadVh5NjNHU1UyNk9iYmVWQWxJanhkcWVMWkZZU0JNQ2VRMGsxd0Iyc0R6SnlPMzFVNnp2SEhZTWluYjlsRTB1T000S0JrMklKd0lQZ2xIWFJTNTjSAaQBQVVfeXFMUFgwRklZaXVmV1k0dmFVNnlWZFlDdmdGM21fNUtiREZlaHlBZ0FsU3VQZnF5bExaLTVfTG94TUVZOEV4eEdNZjcyY1B2NGRhdXlfTVhoTWVEN0tUZ3BZZUc4YVQzZ0pPcTlDamcxWVlfY0RmOGt0bWhNRG9jUGMwc2UxRjhidXZEZ05kdW1EVC1Ib0RFODVlOG9rWlBWVjVGeDQ0WXE?oc=5",
-      "date": "Jun 10, 2020",
-      "source": "CNBC"
+      "headline": "Bank Holidays In December 2026: Check State-Wise List Of Bank Closures, Christmas And Weekends",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNanRnNWl6dGF6TllSMlpPRW1EVDJXMEY0WnFDQlNYZWR3Q09tbE5lMzBCbGFpTWY3WEtFcS00QlJ0V01kNW9IR1hIVUxKam9NODBheEFuOUNZY2E1czBMVGhGNGkyVXk0ZDNtdWx0RzdKdVllajEwR2RIRWt6dkI1aDR5eGhxQUZNRFZRQ2RpNk4tM1U1WndLOHhyVHVkQndsYnRUa2tlc3dXQlRJVms0V3ZCaDJSRUxFdDdQV2NBZ1dXNktSTTdUWTRn0gHSAUFVX3lxTE55NmJtQnY0eEhqYnVjNTRyVEcyRVIyZ19fU29INV9hX1Frdmx2MzYxTWs2QjRGelFwdVBkS0x3UDFkZEhtN2Vmd2FLSXQ3aHpiMGx0ejJSaUxpQlo1OGdaSlZzclFOeVZaQXFPQ0lNSlNhRGNyMkR6aG9UWnU5ckxmUFRiSjVvRGdPV3p6UHRiSzdHTEhubk5TWWRaQWJhVk51N205UUJhMzRjV3FrYUdtX2hxbUdUUURZTDhmUzBCdHY2Y3U2ZVdXbWZNaEZ6ZVhqdw?oc=5",
+      "date": "Dec 1, 2026",
+      "source": "NDTV"
     },
     {
       "inst": "industry",
       "instLabel": "Industry-wide",
       "color": "c-gray",
       "category": "closures",
-      "headline": "Are banks open on Thanksgiving 2026? Branch hours, ATMs, and Black Friday reopening",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONUFxV3Nsb3lnaTVKQzlBYzZ4MjUtdkFJYXJSbjhxTFJEM1hCaU85U1ByWTJuUWFiZzFQUEUyb0FPQlFvOXo1M2dGNFJiMUNldjA0VlJsZ1BoRkpUNEFabUllQ19sNThjZDRPVEQzU1pyVW9sT1Y3V0hHQ1o0ejFrVk05MHVGU09wc1BHYnVSQjJ5MUhKbFJMbTBCdG1IWi1YR1lfZFBydWQ1VDFwRGtUVWI5dW5wTnlROG4wU2tuajVTVjJMRUg2btIBzgFBVV95cUxPQUYxWm9CNWhIblZVbUJDbUNYVnY3V3dlSm43LV9FazRqZEQ5MERmN2pZLVktUnRZMXE5WU43ajF5dG54bzFaaGNhTk5vMzJUS3J4LW02QkRTaThvd3BPQVhxVTNlWjk5YnRFOFppUWxzX2ltcDNWRE51LXlGM1QtekJDUGUxcEJSTnM5V1ZJQjhCXzhYMzQ4bUtaaVQyTzNnaDVtNkdLMGNsVE1WeFBVcmhBUU9ZZ2EtWnpTbWpZbjNvOElLNWpDdkJPRU5HQQ?oc=5",
-      "date": "Nov 25, 2026",
-      "source": "Clarin.com"
-    },
-    {
-      "inst": "industry",
-      "instLabel": "Industry-wide",
-      "color": "c-gray",
-      "category": "closures",
-      "headline": "California Leads Bank Branch Closures as Costs Climb",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcmU2ZkVRV1RpMnZMM2IyNEhFcDFCNVJjZXk2SUJlUDdZS01aVXh2MzdwdzZLN2luRWIxMS14NGRJVnZObXNQUUlOaE9mYkhtYVhSZW9TRkFEUXZ3aFFMVU9ONjZSN1NNVjRpNnhCb0RET3Q1dUVDTFA0aV9HcUg4XzhQSVFVNVp0bmN2ckU2WVAzbXE1c3hQOF9iOURKX3Jh?oc=5",
-      "date": "Nov 24, 2026",
-      "source": "Yahoo Finance"
+      "headline": "Bank branch closures: is your local bank closing?",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOblEyUzcwY0tHUHlxMVQ1MlhfdTdEM1NHMXptMUxhRjhJMDl1b1UxMmJiV2NnbkgyZ0ZFVWpyUnJWSnFqUFN3OFZYWlIwRUs1cWpPMHdqLW9NREV6cnhsRlRXTHVuN0EtWmNsUEJNUDZ6ZGhfNm1mSS1rMU9uWDJPN1Z2WFFwSS15WFhGd0JnT2RGeEdaTkp1bDREazBLU3pKeXVfNUJ6UXF5QklJd0tFUG9pTXJtWnlObnc?oc=5",
+      "date": "Nov 18, 2026",
+      "source": "Which?"
     },
     {
       "inst": "industry",
