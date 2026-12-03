@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T06:27:16.851Z",
+  "updatedAt": "2026-12-03T10:54:43.016Z",
   "categories": [
     {
       "id": "closures",
@@ -48,10 +48,30 @@
       "instLabel": "Guardian Credit Union (AL)",
       "color": "c-teal",
       "category": "closures",
-      "headline": "Guardian Credit Union expanding to Prattville",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSUF4c1JMQVB4V1kxN0tvSjV3OFRGbzU5bEVjT2tPR3NXcXRONHRvdEI3eGpjSF9SSjZSSnNZekgyeVYzZ2xXRElWeUFxaVFudUZKTHRkZzFWcVdFenJENV9GbWZXYTNxdHRWU00yYlZRQjViVmhrX2M3RC1MQ01ETUlhdDhUSFFkanlXa1Q5UmNVNENSSWV5R1dUX1h0cWRsOTNxNA?oc=5",
-      "date": "Feb 24, 2023",
-      "source": "1819 News"
+      "headline": "Guardian Credit Union announces ‘Letters to Santa: A Holiday Giveback’ campaign",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLVJLUnd3MWZiRzVBWFlRbVlOakxsV3RaSjVhTjZETnF6emxiR2hpbjMtVTZrdmdnVjVNRXpHczEtUGY5aGZTSXd4TWR6eGpvVk1IVFA3ZUltb3RhVFdRWWVvOUliRHREZ3JhTHBrMzRCRjlRQnpjb29ySFFuSEJWSS1MWE9BalM3SXd6R3U3dFJYSUxTdnVmdkJLY3RUSHhZWDFONV9PRQ?oc=5",
+      "date": "Nov 27, 2023",
+      "source": "WSFA"
+    },
+    {
+      "inst": "navyfederal",
+      "instLabel": "Navy Federal Credit Union",
+      "color": "c-blue",
+      "category": "closures",
+      "headline": "Navy Federal Credit Union Opening Branch in Newnan",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMVVXOHN4UmRKMDgzcTRyQjhyY0FLUDd5NjRSRFRReFQ5VmhJbUZ0a0UyYlgwVkpqd2c2THFid1RQNEFtdHhwaVQzU2F6QmtoT3dWZFJYa0l4TzRTRVNMZDRwbXFhOC1sWHNqRW9ITVR6cE5lZ1UyU2tEeXB4UnlCbjhXYUFTNG5ZbWVnYnc0Slg?oc=5",
+      "date": "Nov 25, 2024",
+      "source": "The City Menus"
+    },
+    {
+      "inst": "navyfederal",
+      "instLabel": "Navy Federal Credit Union",
+      "color": "c-blue",
+      "category": "closures",
+      "headline": "Navy Federal Credit Union branch in Columbus temporarily closes after positive COVID-19 case",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMjBUM0FWcl9RWDVJMWxubVZhQUpCNmw3X0QwNFlTTzNYRWJadlFOcWI3VC12LTV0NWdleWZIc3hhVU1jMkdPdzhhd2tLTlFyMmppS29DVXlQWmV6a0JuXzlGalo1NTBZSTVoTGxBdkk0SUZQYktJQ0RMNFZMTS1SVEVZejBfTi1EVFlNWTRiWjRIelFDR0F5MGtMRnhiUWI3SUExY0VlQ2lQYmgzdEluYlh0VWxCbDdMcVFN0gHPAUFVX3lxTE9nT1VTR2tIczhhbmNkclBHT293SW40MGtHNjAxaVRQMnR3WDFQWXZ3SkxWcDNfMFFBTWozdVlVUV9kRGpqbFVPY3YycEx5SlFneGJTYU11ZVRZcUQ5RmM1UEVzZTdtQlVNcFRDMXJHLV9IczVab29mYVZGWUx0RFFzbFo4VUJ0X25jdVdaVGtBNWlGTDlSZElMQzE2dEdJVTBRTmpkb2xzcFdwTzI3U3FHTHNzcmVZOXhnN1YxZFFNdk5ON3RhT0dvQXhrTlQ0MA?oc=5",
+      "date": "Aug 31, 2020",
+      "source": "WTVM.com"
     },
     {
       "inst": "marcus",
@@ -64,34 +84,44 @@
       "source": "The Guardian"
     },
     {
-      "inst": "industry",
-      "instLabel": "Industry-wide",
-      "color": "c-gray",
+      "inst": "marcus",
+      "instLabel": "Marcus by Goldman Sachs",
+      "color": "c-coral",
       "category": "closures",
-      "headline": "Bank Holidays In December 2026: Check State-Wise List Of Bank Closures, Christmas And Weekends",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNanRnNWl6dGF6TllSMlpPRW1EVDJXMEY0WnFDQlNYZWR3Q09tbE5lMzBCbGFpTWY3WEtFcS00QlJ0V01kNW9IR1hIVUxKam9NODBheEFuOUNZY2E1czBMVGhGNGkyVXk0ZDNtdWx0RzdKdVllajEwR2RIRWt6dkI1aDR5eGhxQUZNRFZRQ2RpNk4tM1U1WndLOHhyVHVkQndsYnRUa2tlc3dXQlRJVms0V3ZCaDJSRUxFdDdQV2NBZ1dXNktSTTdUWTRn0gHSAUFVX3lxTE55NmJtQnY0eEhqYnVjNTRyVEcyRVIyZ19fU29INV9hX1Frdmx2MzYxTWs2QjRGelFwdVBkS0x3UDFkZEhtN2Vmd2FLSXQ3aHpiMGx0ejJSaUxpQlo1OGdaSlZzclFOeVZaQXFPQ0lNSlNhRGNyMkR6aG9UWnU5ckxmUFRiSjVvRGdPV3p6UHRiSzdHTEhubk5TWWRaQWJhVk51N205UUJhMzRjV3FrYUdtX2hxbUdUUURZTDhmUzBCdHY2Y3U2ZVdXbWZNaEZ6ZVhqdw?oc=5",
-      "date": "Dec 1, 2026",
-      "source": "NDTV"
+      "headline": "Savings surge forces Goldman to shut Marcus to new UK clients",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTjRKYWY0eFA5TkxUdFRlVk0wMEQyTVFvV0pyeDEwdXowRzloQjByeVpwemFRVkZLaFVBYXB5S1JUQk1leTZ6eFNzRmdadVh5NjNHU1UyNk9iYmVWQWxJanhkcWVMWkZZU0JNQ2VRMGsxd0Iyc0R6SnlPMzFVNnp2SEhZTWluYjlsRTB1T000S0JrMklKd0lQZ2xIWFJTNTjSAaQBQVVfeXFMUFgwRklZaXVmV1k0dmFVNnlWZFlDdmdGM21fNUtiREZlaHlBZ0FsU3VQZnF5bExaLTVfTG94TUVZOEV4eEdNZjcyY1B2NGRhdXlfTVhoTWVEN0tUZ3BZZUc4YVQzZ0pPcTlDamcxWVlfY0RmOGt0bWhNRG9jUGMwc2UxRjhidXZEZ05kdW1EVC1Ib0RFODVlOG9rWlBWVjVGeDQ0WXE?oc=5",
+      "date": "Jun 10, 2020",
+      "source": "CNBC"
     },
     {
       "inst": "industry",
       "instLabel": "Industry-wide",
       "color": "c-gray",
       "category": "closures",
-      "headline": "Bank branch closures: is your local bank closing?",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOblEyUzcwY0tHUHlxMVQ1MlhfdTdEM1NHMXptMUxhRjhJMDl1b1UxMmJiV2NnbkgyZ0ZFVWpyUnJWSnFqUFN3OFZYWlIwRUs1cWpPMHdqLW9NREV6cnhsRlRXTHVuN0EtWmNsUEJNUDZ6ZGhfNm1mSS1rMU9uWDJPN1Z2WFFwSS15WFhGd0JnT2RGeEdaTkp1bDREazBLU3pKeXVfNUJ6UXF5QklJd0tFUG9pTXJtWnlObnc?oc=5",
-      "date": "Nov 18, 2026",
-      "source": "Which?"
+      "headline": "Bank Holidays December 2026: Full list of dates & closures",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaUtjWm1QQ19jSTByUTVMa01WLU9kekU4cmF4b2c1cnNKTzJlVE5LaGRyZWtGLWZNc21JWmZFaDJnZDUtN2xmRjhkTFc1OFM1MlNJQW5xaExneWpDMTVGeHo1UDJoM2xvQ3hhdVR3eGlVWTBfdHNSMnhibEh0aXpVVUwwZlFFRllXdHlMR0lKMFdLeXN4cWx4OFh1ckhrODBRa1BQSlhWck81VV9ZdkhyVFlzQkM4Um9vMlR0UU1icWN1U2tyTDdEaW83WTVRUkZVTnJDck04cFhlVEEx0gHjAUFVX3lxTFA0QVhEelU4NGtaZE12NGhONDk4dF9IMzlGSzZzMHh2Z3JRaFhKX0dpOWo2SWdIUTVnSklFSTB2SzM4SHFzT0NqYlp0cEZ0b3NHeWJ4dlJsU1N5SUlfUEI1YUpWakxGa2JMVjVwV0lkbGx4dEU1ZmwySFBuYXFJbm1ycmhhYlJZZG9oMXhva3A3b1R6cmNHT0NBNG1oQ3JpZFRyTC1KREJFcHVTZW9telNQaVlhTVRLVW1na09UQldzbFA2SWozLTYydDFsTE5MNFBsNllxVk9TQ2hQekY2RDVSODlZ?oc=5",
+      "date": "Dec 3, 2026",
+      "source": "BusinessLine"
     },
     {
       "inst": "industry",
       "instLabel": "Industry-wide",
       "color": "c-gray",
       "category": "closures",
-      "headline": "TD Bank Has Closed Dozens of Branches in 2026",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBOYnVHeHVtT1Yyd09tbHpzOFdwOVM1ZUN2cUhvT1Q3WU9INUUya0Nna3htc0hySDBXTC1YdHhKazNQb28zVzBtdmhnQ08ybXZtSWdzbWI5Tk9hU1k0VVpQZzV3?oc=5",
-      "date": "Nov 17, 2026",
-      "source": "FinanceBuzz"
+      "headline": "All the Lloyds and Halifax bank branches closing down this month listed",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTE5Ka01yOHBYaVdGTWtJRlRZUGxkNVNaQ2ExOUhIQVZhbHZNaG84UThNVHg4dGJ5UFRLamhUQmZMS0hpX1VlSzJGUnVOLXZGUXZnN1Utdkg4ak1OUm00YmNzdk12VXlMY3NrUXc0SXFfODFKeUdLaDU3WVo2UnIxZkhldll4ZDZY?oc=5",
+      "date": "Dec 3, 2026",
+      "source": "The Hereford Times"
+    },
+    {
+      "inst": "industry",
+      "instLabel": "Industry-wide",
+      "color": "c-gray",
+      "category": "closures",
+      "headline": "Dec 3 Bank Holiday: Banks Closed in Goa; Check Strike Impact and December 2026 RBI Holiday List",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZU12ZWdFVHNTcWhfLUV0SXROZEpkOUJGUnM0c0V2U0VoZE1jZnRMUURFZFUwRnpWZGh4UFFtcnBXaDZuMkdpSmpnQTJYWEUxTkVKeDdyQTkxa1dQeS1MbWZ1ME44aUhjcUd3eTBTZzlEZjB2MnRXVXJxcUxBdzROcWk3Mm5FNVNyZDBlSlpaUExyRmFZanlxcjlzYkh3YnR6cUxTdjhvWG1KaVFKbjBYRkJ1UQ?oc=5",
+      "date": "Dec 3, 2026",
+      "source": "Kotak Neo"
     }
   ]
 }
