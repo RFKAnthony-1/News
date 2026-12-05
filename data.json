@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T17:39:28.006Z",
+  "updatedAt": "2026-12-05T17:40:59.852Z",
   "categories": [
     {
       "id": "closures",
@@ -28,6 +28,16 @@
       "instLabel": "Guardian Credit Union (AL)",
       "color": "c-teal",
       "category": "closures",
+      "headline": "Guardian Credit Union Great Grits Cook-Off Returns For Its 13th Year",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT3htYWhHUERPOVZVb2l1Y3dOT2xjZzZjZzhEUTZTUDlsX1hOTU00WEdxU3hieXJWVVIxWFJnVExZNUdhYWk2NG5MclJvbGNnWVFfYnVGRFdKZzRIbE1UQlc1T2hRbHRNZ18xRFZkazBoYkdlZEVKVndOSEtvN2F6emZta3Y1cWR2aUR3V2tzalNVbmZ4eTI3MWhoZm9KQU9faEtJVnNIbVoxLVRlc3R3?oc=5",
+      "date": "Oct 9, 2026",
+      "source": "Elmore-Autauga News"
+    },
+    {
+      "inst": "guardian",
+      "instLabel": "Guardian Credit Union (AL)",
+      "color": "c-teal",
+      "category": "closures",
       "headline": "App State & James Madison Advance to Semifinal Saturday at Guardian Credit Union Sun Belt Baseball Championship",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSlZUS0tkYjhjdmFUSXlJUERMSmhnWm5ueE1TeWFCcWZuOVo5SkdNSnNmRmhrLVZWbTgwd1lPRVlqRVdzRDd1ejkxdFdIRzJ1Nlhudkt0dnpqSE9jdmktb0dRNU9VTkhsOTFWR1l6Y1R6RXJmZ1NISGZtT2hiUW51UEl1WUxzNUktREE0REU4NVZ2TDBvN3F5LXp4eHhhaXNVZ1hvWktuSVBsZkd3cmxNYnVreVNua3dlODFReXFhRUZQcEgzT1l2RkZzMERjU0R0NE04Y0wzLV9Ra3hnckJKQU9WRDB2cUZUdUlF?oc=5",
       "date": "May 24, 2024",
@@ -38,40 +48,10 @@
       "instLabel": "Guardian Credit Union (AL)",
       "color": "c-teal",
       "category": "closures",
-      "headline": "Bracket Set for 2024 Guardian Credit Union Sun Belt Conference Baseball Championship Presented by Troy University",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPLURrNmlVa0ZNVDRxdTQ2dUEwbEdWSl9nQjIybEk3TDhMeUJCUjJuXzVqRGJ1WUJncW5xeHJ2cVgxSWxjSjJfdmVTaVY4VDJ6aGdtSFhXdHlZN0QyUkhPWklFT0NfcHpKaXZVZ25kSVluM0lTSGk0RF9CWU05cEt0MXBUd1kxSjZkQzZXbHplRlRZZFJFbzhCSkMtZUw2X0VJbUF6X1pqWU1KVHhNcnJrLUYwcE5SVC11cTVOR05JenBSenI0Z3k0QmdYYzBpblFoekJiNWV5cVBYdTM5TnZxZDJkaE85VDRRUXluY0tvM0s?oc=5",
-      "date": "May 18, 2024",
-      "source": "Sun Belt Conference"
-    },
-    {
-      "inst": "guardian",
-      "instLabel": "Guardian Credit Union (AL)",
-      "color": "c-teal",
-      "category": "closures",
-      "headline": "Guardian Credit Union announces ‘Letters to Santa: A Holiday Giveback’ campaign",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLVJLUnd3MWZiRzVBWFlRbVlOakxsV3RaSjVhTjZETnF6emxiR2hpbjMtVTZrdmdnVjVNRXpHczEtUGY5aGZTSXd4TWR6eGpvVk1IVFA3ZUltb3RhVFdRWWVvOUliRHREZ3JhTHBrMzRCRjlRQnpjb29ySFFuSEJWSS1MWE9BalM3SXd6R3U3dFJYSUxTdnVmdkJLY3RUSHhZWDFONV9PRQ?oc=5",
-      "date": "Nov 27, 2023",
-      "source": "WSFA"
-    },
-    {
-      "inst": "navyfederal",
-      "instLabel": "Navy Federal Credit Union",
-      "color": "c-blue",
-      "category": "closures",
-      "headline": "Navy Federal Credit Union Opening Branch in Newnan",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMVVXOHN4UmRKMDgzcTRyQjhyY0FLUDd5NjRSRFRReFQ5VmhJbUZ0a0UyYlgwVkpqd2c2THFid1RQNEFtdHhwaVQzU2F6QmtoT3dWZFJYa0l4TzRTRVNMZDRwbXFhOC1sWHNqRW9ITVR6cE5lZ1UyU2tEeXB4UnlCbjhXYUFTNG5ZbWVnYnc0Slg?oc=5",
-      "date": "Nov 25, 2024",
-      "source": "The City Menus"
-    },
-    {
-      "inst": "navyfederal",
-      "instLabel": "Navy Federal Credit Union",
-      "color": "c-blue",
-      "category": "closures",
-      "headline": "Navy Federal Credit Union branch in Columbus temporarily closes after positive COVID-19 case",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMjBUM0FWcl9RWDVJMWxubVZhQUpCNmw3X0QwNFlTTzNYRWJadlFOcWI3VC12LTV0NWdleWZIc3hhVU1jMkdPdzhhd2tLTlFyMmppS29DVXlQWmV6a0JuXzlGalo1NTBZSTVoTGxBdkk0SUZQYktJQ0RMNFZMTS1SVEVZejBfTi1EVFlNWTRiWjRIelFDR0F5MGtMRnhiUWI3SUExY0VlQ2lQYmgzdEluYlh0VWxCbDdMcVFN0gHPAUFVX3lxTE9nT1VTR2tIczhhbmNkclBHT293SW40MGtHNjAxaVRQMnR3WDFQWXZ3SkxWcDNfMFFBTWozdVlVUV9kRGpqbFVPY3YycEx5SlFneGJTYU11ZVRZcUQ5RmM1UEVzZTdtQlVNcFRDMXJHLV9IczVab29mYVZGWUx0RFFzbFo4VUJ0X25jdVdaVGtBNWlGTDlSZElMQzE2dEdJVTBRTmpkb2xzcFdwTzI3U3FHTHNzcmVZOXhnN1YxZFFNdk5ON3RhT0dvQXhrTlQ0MA?oc=5",
-      "date": "Aug 31, 2020",
-      "source": "WTVM.com"
+      "headline": "Guardian Credit Union expanding to Prattville",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSUF4c1JMQVB4V1kxN0tvSjV3OFRGbzU5bEVjT2tPR3NXcXRONHRvdEI3eGpjSF9SSjZSSnNZekgyeVYzZ2xXRElWeUFxaVFudUZKTHRkZzFWcVdFenJENV9GbWZXYTNxdHRWU00yYlZRQjViVmhrX2M3RC1MQ01ETUlhdDhUSFFkanlXa1Q5UmNVNENSSWV5R1dUX1h0cWRsOTNxNA?oc=5",
+      "date": "Feb 24, 2023",
+      "source": "1819 News"
     },
     {
       "inst": "marcus",
@@ -98,10 +78,10 @@
       "instLabel": "Industry-wide",
       "color": "c-gray",
       "category": "closures",
-      "headline": "Dec 3 Bank Holiday: Banks Closed in Goa; Check Strike Impact and December 2026 RBI Holiday List",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZU12ZWdFVHNTcWhfLUV0SXROZEpkOUJGUnM0c0V2U0VoZE1jZnRMUURFZFUwRnpWZGh4UFFtcnBXaDZuMkdpSmpnQTJYWEUxTkVKeDdyQTkxa1dQeS1MbWZ1ME44aUhjcUd3eTBTZzlEZjB2MnRXVXJxcUxBdzROcWk3Mm5FNVNyZDBlSlpaUExyRmFZanlxcjlzYkh3YnR6cUxTdjhvWG1KaVFKbjBYRkJ1UQ?oc=5",
-      "date": "Dec 3, 2026",
-      "source": "Kotak Neo"
+      "headline": "All the Lloyds and Halifax bank branches closing down this month listed",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbEdaMTAtc1JkRnNyM0RCSXRwVFdIVWhYTDZ2bGdwOEJWbDlldFZiSmpVNi1hM0pRdlVVdDgzZjA4cEU2b0cxZWdPa3doRWx6bm9fLVBnby1iYmFicndqSDBNNkFNOGhvYUY4OXpCbGluc3BMQW50NkpiUHVJVFBWenJ2WHE?oc=5",
+      "date": "Dec 1, 2026",
+      "source": "in-Cumbria"
     },
     {
       "inst": "industry",
