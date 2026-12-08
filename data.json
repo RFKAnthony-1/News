@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T22:24:27.661Z",
+  "updatedAt": "2026-12-08T21:04:55.583Z",
   "categories": [
     {
       "id": "closures",
@@ -68,16 +68,6 @@
       "instLabel": "Industry-wide",
       "color": "c-gray",
       "category": "closures",
-      "headline": "Full list of all Lloyds and Halifax banks shutting this month and into 2027",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNjFrRHdUNVc4TDI0cHljZzlfbm5mUGRKbFhfbnRLYWZWZ3I4blZDOHV3NVBMMHVhdWRaaVY3VF84TFVoSXg0bGxIUUxKSWNaNFhhZmZTb2p6WWpaTWRaQkJqVXZiaUx5OHVfOWp3ZklIYXg2Tll1ampiS254WHhZTDFOMjlmYUV2ckdIX2s0YTg0cjBVQUc1OHc5bU5NbmfSAaQBQVVfeXFMTmdTcVFkUUZZNFBnbjg3X09DV0lPc2RmM25DbTdIRlNtVGJnZDJ3eWJLeFgwbkVzdzNlU2h4WXNZaC1RRzc0Qm1FczZtSWFqbjRZcHJ1ZW5aaGRtYThjcndxN2UzbVVXWHdIZUtCdHV6S0NqNmpzN3lqYUlVQTZoeHRyQ2hrcWRHVDNtdjkwTkxnNXBoUUJiWHdvdDFOdWJtX3pkTWk?oc=5",
-      "date": "Dec 5, 2026",
-      "source": "Metro.co.uk"
-    },
-    {
-      "inst": "industry",
-      "instLabel": "Industry-wide",
-      "color": "c-gray",
-      "category": "closures",
       "headline": "Bank with 227-year history closes dozens of branches nationwide",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTE1tb0swa1o0VzNKODFSQVI3UkI5U3BSOTdqVFlBVHZ3N19qRUJIaV9TOHBtWDRydG54YUdNWGpHOHdvb1FmRVBvWE45UDUzVk1PUXJVV1pqV0UzdkJtSmFnck9KbzMtY0FVS0gyT0piendkNXdVQjh5Z19EX1dsQmVLNnkwdnBaTnBsRkFSUVkycjJ1dEJsQVRVVQ?oc=5",
       "date": "Nov 26, 2026",
@@ -92,6 +82,16 @@
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNX3lxQ0tuRC04Rk80ODhrU0g5aGdERnBlcWdHci1pVUNudkVoVHd4aG95QThtUDlWaXRRbEdibFRERkt5YTBPaS1UcXI2V1lCSnZEam5jREZaNy1xVl96eUpIUGY0RDlESU8yNU03cUtnV1Vqc0tfdGJxY29CMlZoQUprWWY5anM1SVZUNA?oc=5",
       "date": "Nov 23, 2026",
       "source": "Globest"
+    },
+    {
+      "inst": "industry",
+      "instLabel": "Industry-wide",
+      "color": "c-gray",
+      "category": "closures",
+      "headline": "TD Bank Has Closed Dozens of Branches in 2026",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBOYnVHeHVtT1Yyd09tbHpzOFdwOVM1ZUN2cUhvT1Q3WU9INUUya0Nna3htc0hySDBXTC1YdHhKazNQb28zVzBtdmhnQ08ybXZtSWdzbWI5Tk9hU1k0VVpQZzV3?oc=5",
+      "date": "Nov 17, 2026",
+      "source": "FinanceBuzz"
     }
   ]
 }
