@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T21:04:55.583Z",
+  "updatedAt": "2026-12-09T23:50:35.952Z",
   "categories": [
     {
       "id": "closures",
@@ -54,23 +54,13 @@
       "source": "1819 News"
     },
     {
-      "inst": "marcus",
-      "instLabel": "Marcus by Goldman Sachs",
-      "color": "c-coral",
-      "category": "closures",
-      "headline": "Goldman Sachs closes Marcus account to new UK savers",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdGVsZVZVMkMtMEVYQzFvVHZNdzFoWnNvN0RLekxFUVZFWUYyaTNRWUFKeG1qeVVudWYyM3FhX3VTSzVVQ25weTdQVFU5ZVpqR1lRSDFfMzZteEpyN1NFcFVtVXBndDAtRkpPN2M4YlVZdVpDS20yb0hSY0VvWV9IOTlkalYwYndKSG5Ha3FOWkNaRkF5Qlp1Qlp5NllXb1g2S0xYczd6ZkhJWkVHMFRn?oc=5",
-      "date": "Jun 10, 2020",
-      "source": "The Guardian"
-    },
-    {
       "inst": "industry",
       "instLabel": "Industry-wide",
       "color": "c-gray",
       "category": "closures",
-      "headline": "Bank with 227-year history closes dozens of branches nationwide",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTE1tb0swa1o0VzNKODFSQVI3UkI5U3BSOTdqVFlBVHZ3N19qRUJIaV9TOHBtWDRydG54YUdNWGpHOHdvb1FmRVBvWE45UDUzVk1PUXJVV1pqV0UzdkJtSmFnck9KbzMtY0FVS0gyT0piendkNXdVQjh5Z19EX1dsQmVLNnkwdnBaTnBsRkFSUVkycjJ1dEJsQVRVVQ?oc=5",
-      "date": "Nov 26, 2026",
+      "headline": "California Leads Bank Branch Closures as Costs Climb",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcmU2ZkVRV1RpMnZMM2IyNEhFcDFCNVJjZXk2SUJlUDdZS01aVXh2MzdwdzZLN2luRWIxMS14NGRJVnZObXNQUUlOaE9mYkhtYVhSZW9TRkFEUXZ3aFFMVU9ONjZSN1NNVjRpNnhCb0RET3Q1dUVDTFA0aV9HcUg4XzhQSVFVNVp0bmN2ckU2WVAzbXE1c3hQOF9iOURKX3Jh?oc=5",
+      "date": "Nov 24, 2026",
       "source": "Yahoo Finance"
     },
     {
