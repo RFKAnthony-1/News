@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T23:50:35.952Z",
+  "updatedAt": "2026-12-11T02:15:34.447Z",
   "categories": [
     {
       "id": "closures",
@@ -48,10 +48,40 @@
       "instLabel": "Guardian Credit Union (AL)",
       "color": "c-teal",
       "category": "closures",
-      "headline": "Guardian Credit Union expanding to Prattville",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSUF4c1JMQVB4V1kxN0tvSjV3OFRGbzU5bEVjT2tPR3NXcXRONHRvdEI3eGpjSF9SSjZSSnNZekgyeVYzZ2xXRElWeUFxaVFudUZKTHRkZzFWcVdFenJENV9GbWZXYTNxdHRWU00yYlZRQjViVmhrX2M3RC1MQ01ETUlhdDhUSFFkanlXa1Q5UmNVNENSSWV5R1dUX1h0cWRsOTNxNA?oc=5",
-      "date": "Feb 24, 2023",
-      "source": "1819 News"
+      "headline": "Montgomery-based Guardian Credit Union building HQ in Prattville",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZGw2YTlYRnAweGVjbjIyOF84N0F0YUhtcTMxU2hGbjVzTFBRcmtiLUtGN2RuVTRzdHVHSDdGTzhFRER0YlFvRWlBV1JzaDhKRXFOeFlndFE3LW1VNTVaUW15VTZtNEVqRm84M2sxd2NsRzZyTF9zQmxGLTZWNWRJZjJsNk03cUVZTENwNHE0Y2hxMENyQW5qMll30gGuAUFVX3lxTE5hQWhXNm9qQUpUVUV1WHh3NXRpUWFMc1FKTlNhWW9tS0dBRVhmdFpYSTRodTUzSVlGVEtWOUhkOHlnNUJOeGVaamVjeFlhaFdsU3BQM3FyZHJJZWlXa18xN0JzQjJFd0E1a2pzQVZzd3ZpcE5jYVkyX3k0MXVSdE1GYWdiZ19Ba0NjWHB5Z1prNjRLOG50SUdmb3VPWF93QUFFYVlYWnNrNWZKX05FQQ?oc=5",
+      "date": "Feb 23, 2023",
+      "source": "WSFA"
+    },
+    {
+      "inst": "marcus",
+      "instLabel": "Marcus by Goldman Sachs",
+      "color": "c-coral",
+      "category": "closures",
+      "headline": "Goldman Sachs closes Marcus account to new UK savers",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdGVsZVZVMkMtMEVYQzFvVHZNdzFoWnNvN0RLekxFUVZFWUYyaTNRWUFKeG1qeVVudWYyM3FhX3VTSzVVQ25weTdQVFU5ZVpqR1lRSDFfMzZteEpyN1NFcFVtVXBndDAtRkpPN2M4YlVZdVpDS20yb0hSY0VvWV9IOTlkalYwYndKSG5Ha3FOWkNaRkF5Qlp1Qlp5NllXb1g2S0xYczd6ZkhJWkVHMFRn?oc=5",
+      "date": "Jun 10, 2020",
+      "source": "The Guardian"
+    },
+    {
+      "inst": "industry",
+      "instLabel": "Industry-wide",
+      "color": "c-gray",
+      "category": "closures",
+      "headline": "Which Banks Are Closing the Most Branches in 2026? | Banking Advice | U.S. News",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMFNQMzdnOWxVVGQwamloTHJ4TWVUZHZEcExNZ2tEcEZaWGpUdWVjMFRuTW5fVmhTX1dFdmV3UllXYmZ6LXpELVZmbXFkdkRXX0lreUVxd1hYcUw0SFhJbmRndmtqV3FxXzZoaDZYeExQemxXWnRZbG1Td0g0cUxGU0pMUTF4UmZRVDl5X29fUl9KUDZWc1E?oc=5",
+      "date": "Dec 10, 2026",
+      "source": "U.S. News & World Report"
+    },
+    {
+      "inst": "industry",
+      "instLabel": "Industry-wide",
+      "color": "c-gray",
+      "category": "closures",
+      "headline": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX3hCbjBXZThOZm1DZlNJa2MwZ0VDMFJFUXkwbDBNc2RlTmUtY1B5N0t0MlVPM0wySDh6TkxuY2daN0hHOWVyREdvTjhaWmcyRVpYcHdFc29adU1LRFRLS3R2aUEtcjVEdXBISUVDUXFsemdXa1ZpQXFjY3ZtSnhVeHdsR1NpMUN5elVtY21hNEZBUQ?oc=5",
+      "date": "Nov 28, 2026",
+      "source": "NPR"
     },
     {
       "inst": "industry",
@@ -62,26 +92,6 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcmU2ZkVRV1RpMnZMM2IyNEhFcDFCNVJjZXk2SUJlUDdZS01aVXh2MzdwdzZLN2luRWIxMS14NGRJVnZObXNQUUlOaE9mYkhtYVhSZW9TRkFEUXZ3aFFMVU9ONjZSN1NNVjRpNnhCb0RET3Q1dUVDTFA0aV9HcUg4XzhQSVFVNVp0bmN2ckU2WVAzbXE1c3hQOF9iOURKX3Jh?oc=5",
       "date": "Nov 24, 2026",
       "source": "Yahoo Finance"
-    },
-    {
-      "inst": "industry",
-      "instLabel": "Industry-wide",
-      "color": "c-gray",
-      "category": "closures",
-      "headline": "California Posting More Bank Closures Than Any State",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNX3lxQ0tuRC04Rk80ODhrU0g5aGdERnBlcWdHci1pVUNudkVoVHd4aG95QThtUDlWaXRRbEdibFRERkt5YTBPaS1UcXI2V1lCSnZEam5jREZaNy1xVl96eUpIUGY0RDlESU8yNU03cUtnV1Vqc0tfdGJxY29CMlZoQUprWWY5anM1SVZUNA?oc=5",
-      "date": "Nov 23, 2026",
-      "source": "Globest"
-    },
-    {
-      "inst": "industry",
-      "instLabel": "Industry-wide",
-      "color": "c-gray",
-      "category": "closures",
-      "headline": "TD Bank Has Closed Dozens of Branches in 2026",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBOYnVHeHVtT1Yyd09tbHpzOFdwOVM1ZUN2cUhvT1Q3WU9INUUya0Nna3htc0hySDBXTC1YdHhKazNQb28zVzBtdmhnQ08ybXZtSWdzbWI5Tk9hU1k0VVpQZzV3?oc=5",
-      "date": "Nov 17, 2026",
-      "source": "FinanceBuzz"
     }
   ]
 }
