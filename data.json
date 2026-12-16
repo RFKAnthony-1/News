@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T05:59:46.346Z",
+  "updatedAt": "2026-12-16T04:02:26.387Z",
   "categories": [
     {
       "id": "closures",
@@ -54,14 +54,14 @@
       "source": "1819 News"
     },
     {
-      "inst": "navyfederal",
-      "instLabel": "Navy Federal Credit Union",
-      "color": "c-blue",
+      "inst": "marcus",
+      "instLabel": "Marcus by Goldman Sachs",
+      "color": "c-coral",
       "category": "closures",
-      "headline": "Navy Federal Credit Union branch in Columbus temporarily closes after positive COVID-19 case",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMjBUM0FWcl9RWDVJMWxubVZhQUpCNmw3X0QwNFlTTzNYRWJadlFOcWI3VC12LTV0NWdleWZIc3hhVU1jMkdPdzhhd2tLTlFyMmppS29DVXlQWmV6a0JuXzlGalo1NTBZSTVoTGxBdkk0SUZQYktJQ0RMNFZMTS1SVEVZejBfTi1EVFlNWTRiWjRIelFDR0F5MGtMRnhiUWI3SUExY0VlQ2lQYmgzdEluYlh0VWxCbDdMcVFN0gHPAUFVX3lxTE9nT1VTR2tIczhhbmNkclBHT293SW40MGtHNjAxaVRQMnR3WDFQWXZ3SkxWcDNfMFFBTWozdVlVUV9kRGpqbFVPY3YycEx5SlFneGJTYU11ZVRZcUQ5RmM1UEVzZTdtQlVNcFRDMXJHLV9IczVab29mYVZGWUx0RFFzbFo4VUJ0X25jdVdaVGtBNWlGTDlSZElMQzE2dEdJVTBRTmpkb2xzcFdwTzI3U3FHTHNzcmVZOXhnN1YxZFFNdk5ON3RhT0dvQXhrTlQ0MA?oc=5",
-      "date": "Aug 31, 2020",
-      "source": "WTVM.com"
+      "headline": "Goldman Sachs closes Marcus account to new UK savers",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdGVsZVZVMkMtMEVYQzFvVHZNdzFoWnNvN0RLekxFUVZFWUYyaTNRWUFKeG1qeVVudWYyM3FhX3VTSzVVQ25weTdQVFU5ZVpqR1lRSDFfMzZteEpyN1NFcFVtVXBndDAtRkpPN2M4YlVZdVpDS20yb0hSY0VvWV9IOTlkalYwYndKSG5Ha3FOWkNaRkF5Qlp1Qlp5NllXb1g2S0xYczd6ZkhJWkVHMFRn?oc=5",
+      "date": "Jun 10, 2020",
+      "source": "The Guardian"
     },
     {
       "inst": "industry",
@@ -78,20 +78,20 @@
       "instLabel": "Industry-wide",
       "color": "c-gray",
       "category": "closures",
-      "headline": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX3hCbjBXZThOZm1DZlNJa2MwZ0VDMFJFUXkwbDBNc2RlTmUtY1B5N0t0MlVPM0wySDh6TkxuY2daN0hHOWVyREdvTjhaWmcyRVpYcHdFc29adU1LRFRLS3R2aUEtcjVEdXBISUVDUXFsemdXa1ZpQXFjY3ZtSnhVeHdsR1NpMUN5elVtY21hNEZBUQ?oc=5",
-      "date": "Nov 28, 2026",
-      "source": "NPR"
+      "headline": "Full list of all Lloyds and Halifax banks shutting this month and into 2027",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNjFrRHdUNVc4TDI0cHljZzlfbm5mUGRKbFhfbnRLYWZWZ3I4blZDOHV3NVBMMHVhdWRaaVY3VF84TFVoSXg0bGxIUUxKSWNaNFhhZmZTb2p6WWpaTWRaQkJqVXZiaUx5OHVfOWp3ZklIYXg2Tll1ampiS254WHhZTDFOMjlmYUV2ckdIX2s0YTg0cjBVQUc1OHc5bU5NbmfSAaQBQVVfeXFMTmdTcVFkUUZZNFBnbjg3X09DV0lPc2RmM25DbTdIRlNtVGJnZDJ3eWJLeFgwbkVzdzNlU2h4WXNZaC1RRzc0Qm1FczZtSWFqbjRZcHJ1ZW5aaGRtYThjcndxN2UzbVVXWHdIZUtCdHV6S0NqNmpzN3lqYUlVQTZoeHRyQ2hrcWRHVDNtdjkwTkxnNXBoUUJiWHdvdDFOdWJtX3pkTWk?oc=5",
+      "date": "Dec 5, 2026",
+      "source": "Metro.co.uk"
     },
     {
       "inst": "industry",
       "instLabel": "Industry-wide",
       "color": "c-gray",
       "category": "closures",
-      "headline": "California Leads Bank Branch Closures as Costs Climb",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcmU2ZkVRV1RpMnZMM2IyNEhFcDFCNVJjZXk2SUJlUDdZS01aVXh2MzdwdzZLN2luRWIxMS14NGRJVnZObXNQUUlOaE9mYkhtYVhSZW9TRkFEUXZ3aFFMVU9ONjZSN1NNVjRpNnhCb0RET3Q1dUVDTFA0aV9HcUg4XzhQSVFVNVp0bmN2ckU2WVAzbXE1c3hQOF9iOURKX3Jh?oc=5",
-      "date": "Nov 24, 2026",
-      "source": "Yahoo Finance"
+      "headline": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX3hCbjBXZThOZm1DZlNJa2MwZ0VDMFJFUXkwbDBNc2RlTmUtY1B5N0t0MlVPM0wySDh6TkxuY2daN0hHOWVyREdvTjhaWmcyRVpYcHdFc29adU1LRFRLS3R2aUEtcjVEdXBISUVDUXFsemdXa1ZpQXFjY3ZtSnhVeHdsR1NpMUN5elVtY21hNEZBUQ?oc=5",
+      "date": "Nov 28, 2026",
+      "source": "NPR"
     }
   ]
 }
