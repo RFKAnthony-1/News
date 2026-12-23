@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T16:26:58.374Z",
+  "updatedAt": "2026-12-23T16:13:58.974Z",
   "categories": [
     {
       "id": "closures",
@@ -68,16 +68,6 @@
       "instLabel": "Industry-wide",
       "color": "c-gray",
       "category": "closures",
-      "headline": "Banks to observe up to 7 closure days in the next two weeks in December 2026",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaFVWR2xvOWpteHllNXZHUE02S0VLMFczazVvQWhtTGVHQXBWalFmamhTY25kRmJmc2N3QlpfcGVJNzctblZfdmxLV01QYlczaXAtVHFqTVNPeTNJaU5kUENTZmdLU3dmeGMwTHpudUYxNFpBSkxrSjhtTHhRNWpJb0xSMmZGMWFfZzVScWVwYk1XbDlSaVQtR2d3LVpHREo1MkxyMEIxbXlvaDRVNG1MaE9LNVNOZUkzMTNaZ0VzTk03VGZnQ25oQjBEdWJ5TnpCUE530gHYAUFVX3lxTFBPVzVMOW1QbzJ5eGVNdlNXSGRyUkxCX28zM3puVlJ4azhzYmdueU96SGpLN05TMjl1LVk3cEVuc1lBdUF1SWRSa0p5bWNiLUFEaWY0UzZCdDJPNW1YVjRXcFJfN2NtakU3Y00yX2UyYkxxR3dxRGp5ZHF0cjNVX3hzLW50VXdlTlJENmgyRWdoRjZwQ19LTDJVLVFxMzNycjdhWHB5REJGM21oT0xsaUNDRUFLVU44WW5wQzJtV2Y0VGtfaDB5VDNQTXNmRlcxcnA4M0FKY29WTQ?oc=5",
-      "date": "Dec 22, 2026",
-      "source": "bfsi.economictimes.indiatimes.com"
-    },
-    {
-      "inst": "industry",
-      "instLabel": "Industry-wide",
-      "color": "c-gray",
-      "category": "closures",
       "headline": "What's closed Christmas Eve? Are banks and the post office open?",
       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNMHlaYXIzT1llWWdaSnJKaEJya2hIeEkxbVJFMFl6a0FOLTFwQkdvMWpESXEzV2dEYlg3Y045ZGNtRDByaXNQaWVfaUtCYUgxanRPNlB4MDBDbTNoTWdhVF81ZFMtcVdBRTV1MzFKWktJSFVHcjU0c3J5M0tnUjl1TlVMQ2dqMms5aVFxU1NYQkJ0S2c2QkZ2WDVuWjBUMnJWZFdTbHU4SW41SlJMUGl5cDZ1djI5TUxYM0hiLVlFOW54bW1sQWpZZ21NdjZpY2ZDOGR0dkJ6ZjhQVF9LU2FCVjREbWpsSmdYUGNPRGo5ekc2dGVwUkI3TQ?oc=5",
       "date": "Dec 21, 2026",
@@ -92,6 +82,16 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaFUzRFowSC1EZF9GcU9sUE5NazBuOEk2cjRENUp0ZnkxMkU2Z244UERzYmplekV1cXg5ejlKbmxFajBZdUN1c1dYRkwxTDZwbU9KNXVGdzRQaXRET3doaFZxZjhoMWdmbTduYWl1UmphWFdwVVBqMlhvNV9XVEg3XzRfNjhpR3JQLXFkVXE0bmd6dnNmSi11TV8tQ0hIY0VZOEFfUFdB?oc=5",
       "date": "Dec 21, 2026",
       "source": "Fast Company"
+    },
+    {
+      "inst": "industry",
+      "instLabel": "Industry-wide",
+      "color": "c-gray",
+      "category": "closures",
+      "headline": "U.S. Bank Is Closing Local Branches in 2026: Is Yours One?",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9xM1d3bmhPZDlqcHVMTVZFWWs0djljWWFOaW5tbFJmZ0h3VnJJNFNJU0g5bExCaGdJUDlHbFYzUWw2dkFYWkNfYklSQVdxcDZ5X2VFY0VNYWtZTktIZ2pvaWF3?oc=5",
+      "date": "Dec 21, 2026",
+      "source": "FinanceBuzz"
     }
   ]
 }
