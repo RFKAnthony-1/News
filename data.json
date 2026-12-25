@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T16:03:11.666Z",
+  "updatedAt": "2026-12-25T16:11:29.136Z",
   "categories": [
     {
       "id": "closures",
@@ -48,20 +48,30 @@
       "instLabel": "Guardian Credit Union (AL)",
       "color": "c-teal",
       "category": "closures",
-      "headline": "Montgomery-based Guardian Credit Union building HQ in Prattville",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZGw2YTlYRnAweGVjbjIyOF84N0F0YUhtcTMxU2hGbjVzTFBRcmtiLUtGN2RuVTRzdHVHSDdGTzhFRER0YlFvRWlBV1JzaDhKRXFOeFlndFE3LW1VNTVaUW15VTZtNEVqRm84M2sxd2NsRzZyTF9zQmxGLTZWNWRJZjJsNk03cUVZTENwNHE0Y2hxMENyQW5qMll30gGuAUFVX3lxTE5hQWhXNm9qQUpUVUV1WHh3NXRpUWFMc1FKTlNhWW9tS0dBRVhmdFpYSTRodTUzSVlGVEtWOUhkOHlnNUJOeGVaamVjeFlhaFdsU3BQM3FyZHJJZWlXa18xN0JzQjJFd0E1a2pzQVZzd3ZpcE5jYVkyX3k0MXVSdE1GYWdiZ19Ba0NjWHB5Z1prNjRLOG50SUdmb3VPWF93QUFFYVlYWnNrNWZKX05FQQ?oc=5",
-      "date": "Feb 23, 2023",
-      "source": "WSFA"
+      "headline": "Guardian Credit Union expanding to Prattville",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSUF4c1JMQVB4V1kxN0tvSjV3OFRGbzU5bEVjT2tPR3NXcXRONHRvdEI3eGpjSF9SSjZSSnNZekgyeVYzZ2xXRElWeUFxaVFudUZKTHRkZzFWcVdFenJENV9GbWZXYTNxdHRWU00yYlZRQjViVmhrX2M3RC1MQ01ETUlhdDhUSFFkanlXa1Q5UmNVNENSSWV5R1dUX1h0cWRsOTNxNA?oc=5",
+      "date": "Feb 24, 2023",
+      "source": "1819 News"
     },
     {
-      "inst": "marcus",
-      "instLabel": "Marcus by Goldman Sachs",
-      "color": "c-coral",
+      "inst": "industry",
+      "instLabel": "Industry-wide",
+      "color": "c-gray",
       "category": "closures",
-      "headline": "Goldman Sachs closes Marcus account to new UK savers",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdGVsZVZVMkMtMEVYQzFvVHZNdzFoWnNvN0RLekxFUVZFWUYyaTNRWUFKeG1qeVVudWYyM3FhX3VTSzVVQ25weTdQVFU5ZVpqR1lRSDFfMzZteEpyN1NFcFVtVXBndDAtRkpPN2M4YlVZdVpDS20yb0hSY0VvWV9IOTlkalYwYndKSG5Ha3FOWkNaRkF5Qlp1Qlp5NllXb1g2S0xYczd6ZkhJWkVHMFRn?oc=5",
-      "date": "Jun 10, 2020",
-      "source": "The Guardian"
+      "headline": "Full list of 23 bank branches closing in 5 months - including Halifax and NatWest",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVWU0RjMwMFpyaWxqS2NOSTJxWGZ3SHBuU0YyTFNzdGZtVnBFcXVwNEFMUlc1S2dZR1gxd1hWX3dmSzZHR09QdkJxV3lHaGJKYW1yc2Y5b1Mzekc1aHEtNUFXYVZ6OVlOQkNLX29LelRseEczOUhCa3BqaExWTVluVdIBhgFBVV95cUxPeHp2bGU2dHAtaDhxY3Q3d2pLTEdxTHpSTS1qdXMxMFFpT0JfOUlTLUxyOUhtMC1TTjZlcGZ4NlBfUi1yc0VRQjNEZzQ3R1Z3U19kN09peFlkNUV2UDJ4cjRZOTJhOHRhbUVDT2tpVEZ3UW1GdVo2aWdIdVBKLXBYcjVXbE4zUQ?oc=5",
+      "date": "Dec 25, 2026",
+      "source": "Daily Express"
+    },
+    {
+      "inst": "industry",
+      "instLabel": "Industry-wide",
+      "color": "c-gray",
+      "category": "closures",
+      "headline": "Banks to observe up to 7 closure days in the next two weeks in December 2026",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaFVWR2xvOWpteHllNXZHUE02S0VLMFczazVvQWhtTGVHQXBWalFmamhTY25kRmJmc2N3QlpfcGVJNzctblZfdmxLV01QYlczaXAtVHFqTVNPeTNJaU5kUENTZmdLU3dmeGMwTHpudUYxNFpBSkxrSjhtTHhRNWpJb0xSMmZGMWFfZzVScWVwYk1XbDlSaVQtR2d3LVpHREo1MkxyMEIxbXlvaDRVNG1MaE9LNVNOZUkzMTNaZ0VzTk03VGZnQ25oQjBEdWJ5TnpCUE530gHYAUFVX3lxTFBPVzVMOW1QbzJ5eGVNdlNXSGRyUkxCX28zM3puVlJ4azhzYmdueU96SGpLN05TMjl1LVk3cEVuc1lBdUF1SWRSa0p5bWNiLUFEaWY0UzZCdDJPNW1YVjRXcFJfN2NtakU3Y00yX2UyYkxxR3dxRGp5ZHF0cjNVX3hzLW50VXdlTlJENmgyRWdoRjZwQ19LTDJVLVFxMzNycjdhWHB5REJGM21oT0xsaUNDRUFLVU44WW5wQzJtV2Y0VGtfaDB5VDNQTXNmRlcxcnA4M0FKY29WTQ?oc=5",
+      "date": "Dec 22, 2026",
+      "source": "bfsi.economictimes.indiatimes.com"
     },
     {
       "inst": "industry",
@@ -72,26 +82,6 @@
       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNMHlaYXIzT1llWWdaSnJKaEJya2hIeEkxbVJFMFl6a0FOLTFwQkdvMWpESXEzV2dEYlg3Y045ZGNtRDByaXNQaWVfaUtCYUgxanRPNlB4MDBDbTNoTWdhVF81ZFMtcVdBRTV1MzFKWktJSFVHcjU0c3J5M0tnUjl1TlVMQ2dqMms5aVFxU1NYQkJ0S2c2QkZ2WDVuWjBUMnJWZFdTbHU4SW41SlJMUGl5cDZ1djI5TUxYM0hiLVlFOW54bW1sQWpZZ21NdjZpY2ZDOGR0dkJ6ZjhQVF9LU2FCVjREbWpsSmdYUGNPRGo5ekc2dGVwUkI3TQ?oc=5",
       "date": "Dec 21, 2026",
       "source": "Delawareonline.com"
-    },
-    {
-      "inst": "industry",
-      "instLabel": "Industry-wide",
-      "color": "c-gray",
-      "category": "closures",
-      "headline": "Wells Fargo has closed dozens of bank branches in 2026: See the list of shuttered locations",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaFUzRFowSC1EZF9GcU9sUE5NazBuOEk2cjRENUp0ZnkxMkU2Z244UERzYmplekV1cXg5ejlKbmxFajBZdUN1c1dYRkwxTDZwbU9KNXVGdzRQaXRET3doaFZxZjhoMWdmbTduYWl1UmphWFdwVVBqMlhvNV9XVEg3XzRfNjhpR3JQLXFkVXE0bmd6dnNmSi11TV8tQ0hIY0VZOEFfUFdB?oc=5",
-      "date": "Dec 21, 2026",
-      "source": "Fast Company"
-    },
-    {
-      "inst": "industry",
-      "instLabel": "Industry-wide",
-      "color": "c-gray",
-      "category": "closures",
-      "headline": "U.S. Bank Is Closing Local Branches in 2026: Is Yours One?",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9xM1d3bmhPZDlqcHVMTVZFWWs0djljWWFOaW5tbFJmZ0h3VnJJNFNJU0g5bExCaGdJUDlHbFYzUWw2dkFYWkNfYklSQVdxcDZ5X2VFY0VNYWtZTktIZ2pvaWF3?oc=5",
-      "date": "Dec 21, 2026",
-      "source": "FinanceBuzz"
     }
   ]
 }
