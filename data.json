@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T19:41:11.162Z",
+  "updatedAt": "2026-12-29T16:54:52.870Z",
   "categories": [
     {
       "id": "closures",
@@ -28,6 +28,16 @@
       "instLabel": "Guardian Credit Union (AL)",
       "color": "c-teal",
       "category": "closures",
+      "headline": "Ribbon cutting for Guardian Credit Union in Ozark",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSXB2LURYRFhrYW1NcnQ1MGo2TlROb0xDNkdwYjZzVVR2VzVQaDF3Z1R0NXVWS25WanRTalZtUi1RN0hFdEREUXFMeEhHZnYtQU02Zk44V01pUTlKaXE0aUpaREtEWDVONVJqREdZcGFtazhXN0daaDNQQ1N2VEhLMTBpWHA3WGo2b21jUGRsWDVvZ1hzdzZ6YUF4Vkg1MS1UdFRCMjBjbkUyTDFmMElSdlVCSDRlckVxLVhZ?oc=5",
+      "date": "Oct 13, 2026",
+      "source": "NewsBreak: Local News & Alerts"
+    },
+    {
+      "inst": "guardian",
+      "instLabel": "Guardian Credit Union (AL)",
+      "color": "c-teal",
+      "category": "closures",
       "headline": "Guardian Credit Union Great Grits Cook-Off Returns For Its 13th Year",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT3htYWhHUERPOVZVb2l1Y3dOT2xjZzZjZzhEUTZTUDlsX1hOTU00WEdxU3hieXJWVVIxWFJnVExZNUdhYWk2NG5MclJvbGNnWVFfYnVGRFdKZzRIbE1UQlc1T2hRbHRNZ18xRFZkazBoYkdlZEVKVndOSEtvN2F6emZta3Y1cWR2aUR3V2tzalNVbmZ4eTI3MWhoZm9KQU9faEtJVnNIbVoxLVRlc3R3?oc=5",
       "date": "Oct 9, 2026",
@@ -44,14 +54,14 @@
       "source": "Sun Belt Conference"
     },
     {
-      "inst": "guardian",
-      "instLabel": "Guardian Credit Union (AL)",
-      "color": "c-teal",
+      "inst": "navyfederal",
+      "instLabel": "Navy Federal Credit Union",
+      "color": "c-blue",
       "category": "closures",
-      "headline": "Guardian Credit Union expanding to Prattville",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSUF4c1JMQVB4V1kxN0tvSjV3OFRGbzU5bEVjT2tPR3NXcXRONHRvdEI3eGpjSF9SSjZSSnNZekgyeVYzZ2xXRElWeUFxaVFudUZKTHRkZzFWcVdFenJENV9GbWZXYTNxdHRWU00yYlZRQjViVmhrX2M3RC1MQ01ETUlhdDhUSFFkanlXa1Q5UmNVNENSSWV5R1dUX1h0cWRsOTNxNA?oc=5",
-      "date": "Feb 24, 2023",
-      "source": "1819 News"
+      "headline": "Navy Federal Credit Union opening second Charlotte-area branch in less than a year",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSWFFU0czUnN6bl8wYTNBUTJzSWV4Vmo0ZUFyMGdvZHd3TUF5LVFxYXlKOGVLVWphcEJjeWJnUE1DMy1kVDJLYkw4Q1U0b1RDaWlnQ0s5cEI5cHVXY2FOazJRc3M2S0ZVOVJmc2tQNTBzTXhNOThXZ1hfdWxxUmVkSU9seVZGQ05PdU1iTndiSmkyMkVUYXE0bXJyY1VFOFlUeXYxcUliOVFLd2d3WUE?oc=5",
+      "date": "Sep 4, 2026",
+      "source": "The Business Journals"
     },
     {
       "inst": "marcus",
@@ -64,34 +74,44 @@
       "source": "The Guardian"
     },
     {
+      "inst": "marcus",
+      "instLabel": "Marcus by Goldman Sachs",
+      "color": "c-coral",
+      "category": "closures",
+      "headline": "Savings surge forces Goldman to shut Marcus to new UK clients",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTjRKYWY0eFA5TkxUdFRlVk0wMEQyTVFvV0pyeDEwdXowRzloQjByeVpwemFRVkZLaFVBYXB5S1JUQk1leTZ6eFNzRmdadVh5NjNHU1UyNk9iYmVWQWxJanhkcWVMWkZZU0JNQ2VRMGsxd0Iyc0R6SnlPMzFVNnp2SEhZTWluYjlsRTB1T000S0JrMklKd0lQZ2xIWFJTNTjSAaQBQVVfeXFMUFgwRklZaXVmV1k0dmFVNnlWZFlDdmdGM21fNUtiREZlaHlBZ0FsU3VQZnF5bExaLTVfTG94TUVZOEV4eEdNZjcyY1B2NGRhdXlfTVhoTWVEN0tUZ3BZZUc4YVQzZ0pPcTlDamcxWVlfY0RmOGt0bWhNRG9jUGMwc2UxRjhidXZEZ05kdW1EVC1Ib0RFODVlOG9rWlBWVjVGeDQ0WXE?oc=5",
+      "date": "Jun 10, 2020",
+      "source": "CNBC"
+    },
+    {
+      "inst": "industry",
+      "instLabel": "Industry-wide",
+      "color": "c-gray",
+      "category": "closures",
+      "headline": "At least 19 UK high street banks will close in January. Here’s a list of all impacted",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNclNpS3pIZ3pHd3JYUHp0VktzazJ5VUNISFNwVnFlZmdrTzdQYzJaNlFzNHhLaHc2SEs1TXdCUmZlX01CYlR5Q2J4aWF2OU5fMDNsLVZRdERHMDZ6UTNyZ2ExWTJjd2tHS0hydFkzMnoxeEZVcmx0Vk8zbTBWbTZxTmhxWGNOR3ZTckxxeUVYSmpzWG9rUmJVSUlMNEI2REFkeXV2cGVvNDFpcnFNOC1iWnFBb3BtakE?oc=5",
+      "date": "Dec 27, 2026",
+      "source": "Newswav"
+    },
+    {
       "inst": "industry",
       "instLabel": "Industry-wide",
       "color": "c-gray",
       "category": "closures",
       "headline": "Full list of Lloyds, Barclays and Santander bank branch closures as 19 set to shut",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPc0RVM1pCeHlJQ2xNZXV6TmRSRjZxSGIwa0gzOFJJLTFxQ3FRODAyZ2VJNkhNMVJ3c1RKeGFHODhMZUVvREVrQUNmcEZ6dlF6YW5iWTV4TkRMY0MtdUJHdXNEV2pCa3lEZ3pBWnJnNmh0MkJfSzdTUDRiN1RHRDRYYjBiZklQZ0kxQUw2SlcwbTNJQmx1TWJWZUJFUElzOFM3NjV3OGxWWHZtQ1E?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOak0xQ3d4bjRFRU9xTGlsdGRLRFJySjFNMnFmSWpNSHZjazVVdHliYlI0RC05ZndIcG1sMFVzcmt4Y3NiSHhRZ1ZPSjg2OVpEM0k3b3F3S1cwZW1DS2RqLUhFRHUyMzBXT1hQdDRGREhOYkN0cU1Ja3BEcE8teGt2OFBR?oc=5",
       "date": "Dec 27, 2026",
-      "source": "The Independent"
+      "source": "Yahoo News New Zealand"
     },
     {
       "inst": "industry",
       "instLabel": "Industry-wide",
       "color": "c-gray",
       "category": "closures",
-      "headline": "Full list of 23 bank branches closing in 5 months - including Halifax and NatWest",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxdHFNTDc4bVA1Zl91a1ZPc1d3bkpHdWtWR04yRjVINS1OWE8yX04tRDU4UzZWVzhSZXBtMlNqSER2NFd0MHFnRU1MbzNmVWZ0bHo1MGJ4TW9fclQzQzBuNS1JYWRCRVNPa0lfVFVqMjJpbmVibVFfY1Fn?oc=5",
-      "date": "Dec 25, 2026",
-      "source": "AOL.com"
-    },
-    {
-      "inst": "industry",
-      "instLabel": "Industry-wide",
-      "color": "c-gray",
-      "category": "closures",
-      "headline": "Are banks open on Christmas Eve and Christmas Day? Here's a list of all 2026 bank holidays and closures.",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYk5jT2wtVkR3bjJiOC1uN3RiYWlvcEVmaTJuWktTTXBmdWZsSTZWQlhoV1J2Z2hQcTVRbGVPYjVNMlVIU25NZG4yV2U3UnRlcktUZWtmMks5d2pDRmcwajRFYms3cWRZOHVCaHp3S0c2NHVNLUtFM3pEU3NTZlBGMDk4UVlERGVzMURLdkZ3SGVlOGZxc0N5R0V3?oc=5",
-      "date": "Dec 24, 2026",
-      "source": "Yahoo Finance"
+      "headline": "UK Bank Branch Closures in January: Full List for Barclays, Lloyds and Santander",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb0M2YmZ6QmZIbkpQVXZXcWk2Wnc0bHM5VzNiVWZDZjB2U2d2elRpT1c4OUdtOUxSTHBsZGRlS2F0MkZDLUM0S21xaFZUYUdCdE9jaDRSNEM2WWlUTU5JTV9OZEpObEJBdkNRaGdkeHdyeG9VVHE5OUI1Q0dIVlI5MzhPZlhIeU1mQlNSOWhkSGhjVmViakhhdFJfb3R1Z2Ffbi0yQlp3eUdvUFBaM1BGLXJBRmdwTmgwUmc?oc=5",
+      "date": "Dec 27, 2026",
+      "source": "Around Prague"
     }
   ]
 }
