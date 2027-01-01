@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T16:56:20.019Z",
+  "updatedAt": "2027-01-01T17:02:41.006Z",
   "categories": [
     {
       "id": "closures",
@@ -54,16 +54,6 @@
       "source": "1819 News"
     },
     {
-      "inst": "navyfederal",
-      "instLabel": "Navy Federal Credit Union",
-      "color": "c-blue",
-      "category": "closures",
-      "headline": "Navy Federal Credit Union opening second Charlotte-area branch in less than a year",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSWFFU0czUnN6bl8wYTNBUTJzSWV4Vmo0ZUFyMGdvZHd3TUF5LVFxYXlKOGVLVWphcEJjeWJnUE1DMy1kVDJLYkw4Q1U0b1RDaWlnQ0s5cEI5cHVXY2FOazJRc3M2S0ZVOVJmc2tQNTBzTXhNOThXZ1hfdWxxUmVkSU9seVZGQ05PdU1iTndiSmkyMkVUYXE0bXJyY1VFOFlUeXYxcUliOVFLd2d3WUE?oc=5",
-      "date": "Sep 4, 2026",
-      "source": "The Business Journals"
-    },
-    {
       "inst": "marcus",
       "instLabel": "Marcus by Goldman Sachs",
       "color": "c-coral",
@@ -72,6 +62,26 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdGVsZVZVMkMtMEVYQzFvVHZNdzFoWnNvN0RLekxFUVZFWUYyaTNRWUFKeG1qeVVudWYyM3FhX3VTSzVVQ25weTdQVFU5ZVpqR1lRSDFfMzZteEpyN1NFcFVtVXBndDAtRkpPN2M4YlVZdVpDS20yb0hSY0VvWV9IOTlkalYwYndKSG5Ha3FOWkNaRkF5Qlp1Qlp5NllXb1g2S0xYczd6ZkhJWkVHMFRn?oc=5",
       "date": "Jun 10, 2020",
       "source": "The Guardian"
+    },
+    {
+      "inst": "marcus",
+      "instLabel": "Marcus by Goldman Sachs",
+      "color": "c-coral",
+      "category": "closures",
+      "headline": "Savings surge forces Goldman to shut Marcus to new UK clients",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTjRKYWY0eFA5TkxUdFRlVk0wMEQyTVFvV0pyeDEwdXowRzloQjByeVpwemFRVkZLaFVBYXB5S1JUQk1leTZ6eFNzRmdadVh5NjNHU1UyNk9iYmVWQWxJanhkcWVMWkZZU0JNQ2VRMGsxd0Iyc0R6SnlPMzFVNnp2SEhZTWluYjlsRTB1T000S0JrMklKd0lQZ2xIWFJTNTjSAaQBQVVfeXFMUFgwRklZaXVmV1k0dmFVNnlWZFlDdmdGM21fNUtiREZlaHlBZ0FsU3VQZnF5bExaLTVfTG94TUVZOEV4eEdNZjcyY1B2NGRhdXlfTVhoTWVEN0tUZ3BZZUc4YVQzZ0pPcTlDamcxWVlfY0RmOGt0bWhNRG9jUGMwc2UxRjhidXZEZ05kdW1EVC1Ib0RFODVlOG9rWlBWVjVGeDQ0WXE?oc=5",
+      "date": "Jun 10, 2020",
+      "source": "CNBC"
+    },
+    {
+      "inst": "industry",
+      "instLabel": "Industry-wide",
+      "color": "c-gray",
+      "category": "closures",
+      "headline": "15 UK bank branches confirmed to close in January 2027: Barclays, Lloyds Bank, and Santander among affected banks",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQa2lmcHcxWFpjdG1LNXp2TEJpS3hOS2VRTFdHR2JuaTc1QTNMQlNLN3RNN2tIUEprUFRQN3R5MDJhMUFoMC14dFhWdHIzT2dJeVFheDNHWVVIbHFlZ2F6ODZuNS1SZC1yS09XSkZTOXJGNi1wamMyZE9wZ0N4amJTZmdPYTBERXRsRWxmRzkzeHVxdGxtZVdvWms1cGRMazFMQVFRYk5hS3dDaW1SLVZrMWNGZmpqY0dZMDR4QVBHcjVld2gydlUwNnIyZkEyNGZVaTZ6akJDRmxmUQ?oc=5",
+      "date": "Dec 31, 2026",
+      "source": "El Cronista"
     },
     {
       "inst": "industry",
@@ -92,16 +102,6 @@
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNR0YwTl9xSTEyV05DN1pLZDN0Mk94WnRCZmdJMWJYdF9Ta1EzVVM2MVNKYlFDWmtVc0NHRDZReEstUXRsbFZscXBlXzB6eTN0Mnd5WVlWcXQ0ZkZnZjRQRzBuN3pWUTZCeWMzbGh0c2ROb0RxV2RWUVZUZm8yb1dQNktfOWQ1ZC00aVFnWWM4Q0NJWG1uZzgtalVqa0FQUQ?oc=5",
       "date": "Dec 29, 2026",
       "source": "The Guardian"
-    },
-    {
-      "inst": "industry",
-      "instLabel": "Industry-wide",
-      "color": "c-gray",
-      "category": "closures",
-      "headline": "Full list of Lloyds, Barclays and Santander bank branch closures as 19 set to shut",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOak0xQ3d4bjRFRU9xTGlsdGRLRFJySjFNMnFmSWpNSHZjazVVdHliYlI0RC05ZndIcG1sMFVzcmt4Y3NiSHhRZ1ZPSjg2OVpEM0k3b3F3S1cwZW1DS2RqLUhFRHUyMzBXT1hQdDRGREhOYkN0cU1Ja3BEcE8teGt2OFBR?oc=5",
-      "date": "Dec 27, 2026",
-      "source": "Yahoo News New Zealand"
     }
   ]
 }
